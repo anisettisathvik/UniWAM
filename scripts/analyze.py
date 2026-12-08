@@ -136,6 +136,8 @@ def main() -> None:
         for i, (_, runs) in enumerate(groups):
             g = nom[(nom.run == runs[emb]) & (nom.embodiment == emb)]
             if g.empty:
+                ax.text(i + (k - 0.5) * w, 0.02, "not run", rotation=90, ha="center", va="bottom", fontsize=9,
+                        color="0.4")
                 continue
             kk, n = int(g.success.sum()), len(g)
             lo, hi = wilson(kk, n)
@@ -145,12 +147,12 @@ def main() -> None:
             eh.append(hi - kk / n)
         ax.bar(xs, ys, w, yerr=[el, eh], capsize=2, color=COLORS[emb], label=SHORT[emb])
     ax.axvline(2.5, color="0.5", lw=0.8)
-    ax.text(1.0, 1.07, "12,000 steps", ha="center", fontsize=8)
-    ax.text(6.5, 1.07, "4,000 steps", ha="center", fontsize=8)
-    ax.set_xticks(range(len(groups)), [g[0] for g in groups], fontsize=7)
+    ax.text(1.0, 1.07, "12,000 steps", ha="center", fontsize=9)
+    ax.text(6.5, 1.07, "4,000 steps", ha="center", fontsize=9)
+    ax.set_xticks(range(len(groups)), [g[0] for g in groups], fontsize=9)
     ax.set_ylabel("success rate (95% CI)")
     ax.set_ylim(0, 1.13)
-    ax.legend(frameon=False, fontsize=8, loc="upper right")
+    ax.legend(frameon=False, fontsize=9, loc="upper right")
     ax.set_title("Nominal suite, 50 held-out episodes per robot", fontsize=9)
     fig.tight_layout()
     fig.savefig(RES / "fig_ablations.png", dpi=150)
@@ -229,9 +231,9 @@ def main() -> None:
             ax.bar(np.arange(len(suites)) + (k - 0.5) * w, vals, w, yerr=errs, capsize=2, color=COLORS[emb],
                    alpha=0.55 if k == 0 else 1.0, label=label)
         ax.set_xticks(range(len(suites)), [su.replace("_", "\n") for su in suites], fontsize=8)
-        ax.set_title(SHORT[emb], fontsize=9)
+        ax.set_title(SHORT[emb], fontsize=9, loc="left")
         ax.set_ylim(0, 1.05)
-        ax.legend(frameon=False, fontsize=8)
+        ax.legend(frameon=False, fontsize=8, ncol=2, loc="lower right", bbox_to_anchor=(1.0, 1.0), borderaxespad=0.2)
     axes[0].set_ylabel("success rate (95% CI)")
     fig.suptitle("E9: perturbed suites", fontsize=9)
     fig.tight_layout()

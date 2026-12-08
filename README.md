@@ -240,8 +240,6 @@ results/cpu/         per-episode CSVs, tables.md, figures
 
 ## References
 
-Checked against OpenAlex / arXiv.
-
 * Shukor et al. (2025). SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics. arXiv:2506.01844
 * Kim et al. (2024). OpenVLA: An Open-Source Vision-Language-Action Model. CoRL. arXiv:2406.09246
 * Octo Model Team: Ghosh, Walke, Pertsch et al. (2024). Octo: An Open-Source Generalist Robot Policy. RSS. doi:10.15607/RSS.2024.XX.090

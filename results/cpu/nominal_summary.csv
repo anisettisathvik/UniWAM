@@ -1,0 +1,28 @@
+run,model,robot,n,success,ci95,time_s,no_grasp,dropped,wrong_obj,latency_ms
+action_only_s0,action-only (no world-action branch),Panda,50,0.5,"[0.37, 0.63]",4.478000000000001,0.36,0.08,0.0,114.42178322225658
+frozen_only_long_s0,"frozen features only, 12,000 steps",Panda,50,0.86,"[0.74, 0.93]",4.315116279069769,0.08,0.02,0.0,123.97055903225196
+frozen_only_s0,frozen features only (no pixel pathway),Panda,50,0.52,"[0.39, 0.65]",4.6461538461538465,0.3,0.14,0.0,54.947506873122805
+mix_75_25_s0,Panda 75 / UR5e 25,Panda,50,0.38,"[0.26, 0.52]",4.2,0.34,0.24,0.0,106.52671313509398
+mix_quality_s0,"50 / 50, quality-weighted",Panda,50,0.36,"[0.24, 0.50]",4.2027777777777775,0.38,0.24,0.0,51.69736762448722
+no_aux_s0,no auxiliary object-position loss,Panda,50,0.14,"[0.07, 0.26]",7.335714285714287,0.46,0.06,0.1,115.69086280779858
+scripted,scripted demonstrator (privileged),Panda,50,1.0,"[0.93, 1.00]",3.2940000000000005,0.0,0.0,0.0,2.2976559897076814
+shared_masked_s0,shared masked head,Panda,50,0.3,"[0.19, 0.44]",5.813333333333334,0.38,0.3,0.0,87.91345594044425
+shared_sep_long_s0,"UniWAM, 12,000 steps",Panda,50,0.9,"[0.79, 0.96]",4.452222222222222,0.02,0.08,0.0,98.44560110353879
+shared_sep_s0,"UniWAM (shared trunk, separate heads)",Panda,50,0.56,"[0.42, 0.69]",4.698214285714286,0.32,0.06,0.02,51.08054298264305
+single_panda_long_s0,"Panda data only, 12,000 steps",Panda,50,0.62,"[0.48, 0.74]",4.401612903225807,0.16,0.2,0.0,56.57002808686002
+single_panda_s0,Panda data only,Panda,50,0.32,"[0.21, 0.46]",3.94375,0.36,0.26,0.0,108.70466022208666
+wam_consistency_s0,+ consistency loss,Panda,50,0.56,"[0.42, 0.69]",5.269642857142858,0.3,0.12,0.0,110.51711202814086
+wam_ensemble3_s0,3-head world-action ensemble,Panda,50,0.4,"[0.28, 0.54]",4.860000000000001,0.4,0.16,0.0,111.25086922626059
+action_only_s0,action-only (no world-action branch),UR5e,50,0.52,"[0.39, 0.65]",5.665384615384615,0.34,0.08,0.02,108.5296948582866
+frozen_only_long_s0,"frozen features only, 12,000 steps",UR5e,50,0.74,"[0.60, 0.84]",5.036486486486487,0.1,0.12,0.04,121.8687563445641
+frozen_only_s0,frozen features only (no pixel pathway),UR5e,50,0.22,"[0.13, 0.35]",5.490909090909091,0.5,0.26,0.0,77.79344250301568
+mix_75_25_s0,Panda 75 / UR5e 25,UR5e,50,0.16,"[0.08, 0.29]",4.94375,0.54,0.28,0.0,113.26293257067799
+mix_quality_s0,"50 / 50, quality-weighted",UR5e,50,0.22,"[0.13, 0.35]",4.559090909090909,0.56,0.16,0.0,59.2464628473832
+no_aux_s0,no auxiliary object-position loss,UR5e,50,0.14,"[0.07, 0.26]",7.442857142857143,0.58,0.08,0.18,121.54322373851446
+scripted,scripted demonstrator (privileged),UR5e,50,1.0,"[0.93, 1.00]",3.221,0.0,0.0,0.0,0.7725312650538665
+shared_masked_s0,shared masked head,UR5e,50,0.42,"[0.29, 0.56]",5.3047619047619055,0.46,0.1,0.0,85.61948817795033
+shared_sep_long_s0,"UniWAM, 12,000 steps",UR5e,50,0.86,"[0.74, 0.93]",4.782558139534884,0.06,0.08,0.0,139.3714530108498
+shared_sep_s0,"UniWAM (shared trunk, separate heads)",UR5e,50,0.48,"[0.35, 0.61]",5.679166666666667,0.24,0.2,0.0,54.40083810529931
+single_ur5e_s0,UR5e data only,UR5e,50,0.42,"[0.29, 0.56]",5.738095238095238,0.42,0.14,0.0,94.12667022604676
+wam_consistency_s0,+ consistency loss,UR5e,50,0.28,"[0.17, 0.42]",5.7285714285714295,0.32,0.32,0.0,134.51029872227454
+wam_ensemble3_s0,3-head world-action ensemble,UR5e,50,0.36,"[0.24, 0.50]",6.372222222222224,0.46,0.12,0.0,111.8947213135475

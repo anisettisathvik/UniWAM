@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+MUJOCO_LOG.TXT
+*.mp4
+# large caches are rebuilt by the scripts; only the fitted PCA files are kept (the checkpoints need them)
+data/*
+!data/features_v1/
+data/features_v1/*
+!data/features_v1/pca.npz
+!data/features_v1/pca_l3.npz
+!data/features_v1/pca.json
+weights/
+gpu_work/
+gpu_results*.zip
+runs/*.log
+results/cpu/*.log

@@ -1,0 +1,11 @@
+round,run,embodiment,mode,cand_std,margin,random_select,seeds,n,success,switch_rate,seconds
+round1,shared_sep_s0,franka_panda,direct,0.0,0.0,False,900000-900015,16,0.4375,0.0,58
+round1,shared_sep_s0,franka_panda,select,0.6,0.0,False,900000-900015,16,0.0,0.9539473684210528,88
+round1,shared_sep_s0,franka_panda,select,0.2,0.0,False,900000-900015,16,0.25,0.9889908256880734,84
+round1,shared_sep_s0,franka_panda,select,0.2,0.05,False,900000-900015,16,0.4375,0.058411214953271,62
+round1,shared_sep_s0,franka_panda,select,0.1,0.0,False,900000-900015,16,0.625,0.9940652818991098,36
+round2,shared_sep_s0,franka_panda,direct,0.0,0.0,False,900100-900123,24,0.5416666666666666,0.0,62
+round2,shared_sep_s0,franka_panda,select,0.1,0.0,False,900100-900123,24,0.4166666666666667,0.9940119760479041,95
+round2,shared_sep_s0,franka_panda,select,0.1,0.0,True,900100-900123,24,0.5,0.8791848617176128,108
+round2,shared_sep_s0,franka_panda,select,0.05,0.0,False,900100-900123,24,0.4583333333333333,0.9923430321592649,99
+round3,shared_sep_s0,franka_panda,select,0.6,0.0,True,900000-900015,16,0.0,0.881578947368421,94

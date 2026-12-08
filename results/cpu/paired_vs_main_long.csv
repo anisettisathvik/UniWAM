@@ -1,0 +1,4 @@
+robot,run,vs,pairs,diff,ci95,mcnemar_p
+Panda,frozen_only_long_s0,shared_sep_long_s0,50,-0.04,"[-0.16, +0.08]",0.75390625
+Panda,single_panda_long_s0,shared_sep_long_s0,50,-0.28,"[-0.44, -0.10]",0.004343509674072266
+UR5e,frozen_only_long_s0,shared_sep_long_s0,50,-0.12,"[-0.26, +0.00]",0.14599609375

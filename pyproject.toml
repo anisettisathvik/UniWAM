@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniwam"
+version = "0.1.0"
+description = "Embodiment-conditioned vision-language-action and predictive world-action models (Franka Panda + UR5e)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "A. S. S. V. Sathvik" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.2",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "pillow>=10",
+    "tabulate>=0.9",
+    "pyyaml>=6",
+    "robobench>=0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+# GPU tier (SmolVLA backbone, LoRA): see docs/gpu_runbook.md
+vla = ["lerobot[smolvla]>=0.4", "transformers>=4.50", "peft>=0.13"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
